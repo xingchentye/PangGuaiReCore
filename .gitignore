@@ -1,0 +1,17 @@
+# build output
+*.so
+*.a
+*.dll
+*.dylib
+*.h
+/bin/
+/dist/
+# local/runtime
+*.db
+*.db-shm
+*.db-wal
+*.log
+.DS_Store
+# editor
+.idea/
+.vscode/

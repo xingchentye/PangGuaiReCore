@@ -1,0 +1,14 @@
+{
+  "BaseURL": "https://userapi.qiekj.com",
+  "AppSecret": "nFU9pbG8YQoAe1kFh+E7eyrdlSLglwEJeA0wwHB1j5o=",
+  "LocationSecret": "nFU9pbG8YQoAe1kFh+E7eyrdlSLglwEJeA0wwHB1j5o=",
+  "SecretB64": "bkZVOXBiRzhZUW9BZTFrRmgrRTdleXJkbFNMZ2x3RUplQTB3d0hCMWo1bz0=",
+  "Version": "1.151.1",
+  "Channel": "android_app",
+  "PhoneBrand": "Xiaomi",
+  "OAID": "00000000-0000-0000-0000-000000000000",
+  "UserAgent": "QEUser/1.151.1 (com.qiekj.user; build:402; Android 13; userChannel:android_app; version:1.151.1) OkHttp/4.9.0",
+  "AppID": "44efec05494c4ca3a4a7ada47722a1a8",
+  "InterceptorOrder": "head_then_sign",
+  "DBPath": "./pagui.db"
+}
