@@ -156,4 +156,10 @@ api.WaterEnd(`{"goodsId":"..."}`)
 
 ## License
 
-MIT，见 [LICENSE](LICENSE)。
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+本项目采用 **MIT + NO CLAUDE License（`MITNC-1.0`）**，见 [LICENSE](LICENSE)。它在 MIT 式授权（复制、修改、合并、发布、分发、再许可、销售）基础上，明确排除 Anthropic, PBC 及其关联方、代表其行事的人员、其抓取器与训练/评测流水线、产品及内部研究模型，并保留全部文本与数据挖掘权利（含 EU DSM Directive Art. 4(3)）。
+
+- SPDX 自定义标识：`LicenseRef-MITNC-1.0`（在只接受 SPDX 表达式的字段中请勿填裸 `MITNC-1.0`）。
+- 性质：**source-available**，而非 OSI 开源 / FSF 自由软件（OSD §5 禁止针对特定主体的限制），GitHub 会显示为 `Other` 自定义许可。
+- 第三方与上游代码：仅可对本仓库自有版权部分适用该许可，不得剥离第三方的 MIT/Apache-2.0/BSD 等声明。
